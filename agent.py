@@ -32,7 +32,7 @@ def gateway_base():
     def walk(x):
         if isinstance(x, dict):
             for k, v in x.items():
-                if isinstance(v, str) and '/gateway/github/' in v:
+                if k == 'gateway_base_url' and isinstance(v, str):
                     found.append(v)
                 walk(v)
         elif isinstance(x, list):
