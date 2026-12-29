@@ -6,7 +6,7 @@ import json, os, sys, urllib.request, urllib.error
 from pathlib import Path
 PENDING = Path(__file__).with_name('pending.json')
 REPO = os.environ.get('TARGET_REPO', 'Sunburst07/memory-agent')
-LIST_URL = 'https://api.sprites.dev/v1/gateway/list'
+LIST_URL = 'http://sprite.internal/v1/gateway/list'
 
 def draft(instruction):
     title = instruction.strip().rstrip('.')
